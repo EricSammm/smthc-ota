@@ -1,0 +1,25 @@
+{
+  "headers": [
+    {
+      "source": "/updates/(.*)",
+      "headers": [
+        {
+          "key": "expo-protocol-version",
+          "value": "1"
+        },
+        {
+          "key": "expo-sfv-version",
+          "value": "0"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

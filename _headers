@@ -1,0 +1,6 @@
+/updates/*
+  expo-protocol-version: 1
+  expo-sfv-version: 0
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: no-cache, no-store, must-revalidate
+  Access-Control-Allow-Origin: *

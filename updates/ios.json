@@ -1,0 +1,343 @@
+{
+  "id": "b2e3a470-a105-471a-a838-ab326ddf3932",
+  "createdAt": "2026-12-31T19:49:35.700Z",
+  "runtimeVersion": "1.0.0",
+  "launchAsset": {
+    "hash": "GhrTUuVALfof_djOEeKecd02_c5QVMtz9sxL3ZP-nsA",
+    "key": "1a1ad352e5402dfa1ffdd8ce11e29e71dd36fdce5054cb73f6cc4bdd93fe9ec0",
+    "contentType": "application/javascript",
+    "url": "../_expo/static/js/ios/index-54eb6247ebe05477968071f3eedbf524.hbc"
+  },
+  "assets": [
+    {
+      "hash": "CKnVtRPPlH4i7egemoQ72Nd2OmNETNIUhL_edmLMZUM",
+      "key": "08a9d5b513cf947e22ede81e9a843bd8d7763a63444cd21484bfde7662cc6543",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/3f78af31cca60105799838a1a7a59fbd"
+    },
+    {
+      "hash": "FvkimFh7qytGm8E8DfxtXRcbyhC60MkFOtFrwCO_cX0",
+      "key": "16f92298587bab2b469bc13c0dfc6d5d171bca10bad0c9053ad16bc023bf717d",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/31b5ffea3daddc69dd01a1f3d6cf63c5"
+    },
+    {
+      "hash": "pcrrTTlcXjLx1aMKyzgq68Zk8brf0UkxmQfyIV5OPiY",
+      "key": "a5caeb4d395c5e32f1d5a30acb382aebc664f1badfd149319907f2215e4e3e26",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/140c53a7643ea949007aa9a282153849"
+    },
+    {
+      "hash": "AriOrZGt5XENfKGO20Omllpx2TcywG8pDMB6bdJJ6Yc",
+      "key": "02b88ead91ade5710d7ca18edb43a6965a71d93732c06f290cc07a6dd249e987",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/ca4b48e04dc1ce10bfbddb262c8b835f"
+    },
+    {
+      "hash": "lNq58dWxPqB2nRJKLaDQJDPzuZ1t6loHwERqdxWBAMA",
+      "key": "94dab9f1d5b13ea0769d124a2da0d02433f3b99d6dea5a07c0446a77158100c0",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/b49ae8ab2dbccb02c4d11caaacf09eab"
+    },
+    {
+      "hash": "qljzPyOaD7AvXHpsRcBD16msmgkzNYBmlOzW1O3A1qg",
+      "key": "aa58f33f239a0fb02f5c7a6c45c043d7a9ac9a093335806694ecd6d4edc0d6a8",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/b06871f281fee6b241d60582ae9369b9"
+    },
+    {
+      "hash": "xlG4pn0xkyBvYiw8Ow-8pKLycnEIxCErUsHiouhMmzE",
+      "key": "c651b8a67d3193206f622c3c3b0fbca4a2f2727108c4212b52c1e2a2e84c9b31",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/1f77739ca9ff2188b539c36f30ffa2be"
+    },
+    {
+      "hash": "PQavHzHNg6znomWgFLj7Xe4Vdw7KyPelVVUZDmJ-A8I",
+      "key": "3d06af1f31cd83ace7a265a014b8fb5dee15770ecac8f7a55555190e627e03c2",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/605ed7926cf39a2ad5ec2d1f9d391d3d"
+    },
+    {
+      "hash": "BvTQCSPqJGl99d8LkphBdZkdi9JXdqAtUxu0AeOT7EI",
+      "key": "06f4d00923ea24697df5df0b92984175991d8bd25776a02d531bb401e393ec42",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/3b89dd103490708d19a95adcae52210e"
+    },
+    {
+      "hash": "ZPn7YjaB8RImHpovl4JngkOfOSXeqPRKV9Hk25W6bP0",
+      "key": "64f9fb623681f112261e9a2f97826782439f3925dea8f44a57d1e4db95ba6cfd",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/370dd5af19f8364907b6e2c41f45dbbf"
+    },
+    {
+      "hash": "MfCZwT9uS6BfG0cb8XDLVJMklHQiKRc3LePKXPKeaho",
+      "key": "31f099c13f6e4ba05f1b471bf170cb5493249474222917372de3ca5cf29e6a1a",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/adec7d6f310bc577f05e8fe06a5daccf"
+    },
+    {
+      "hash": "vIRLWwLT862rtRTeTgwCCCUtMSNBO9A_Yof6RGrO6Fk",
+      "key": "bc844b5b02d3f3adabb514de4e0c0208252d3123413bd03f6287fa446acee859",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/56c8d80832e37783f12c05db7c8849e2"
+    },
+    {
+      "hash": "fh3QPdTOkLZYBSVUzXRZ3xZxZxc4mlUvpMbVal-JM-Y",
+      "key": "7e1dd03dd4ce90b658052554cd7459df16716717389a552fa4c6d56a5f8933e6",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/e20945d7c929279ef7a6f1db184a4470"
+    },
+    {
+      "hash": "-iq30lV4GbK_5QCeRoRO-nFwzxd753NdQ6oqwSlfHVQ",
+      "key": "fa2ab7d2557819b2bfe5009e46844efa7170cf177be7735d43aa2ac1295f1d54",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/b4eb097d35f44ed943676fd56f6bdc51"
+    },
+    {
+      "hash": "YeirpaTpgf4iz3yOi82-oAR251xiw38Bv37jM2HWhCg",
+      "key": "61e8aba5a4e981fe22cf7c8e8bcdbea00476e75c62c37f01bf7ee33361d68428",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/6e435534bd35da5fef04168860a9b8fa"
+    },
+    {
+      "hash": "7xSfCL3S_wmk4shXNHa3sPP7sVtiOVSt5ZiZ5xdb7do",
+      "key": "ef149f08bdd2ff09a4e2c8573476b7b0f3fbb15b623954ade59899e7175bedda",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/4e85bc9ebe07e0340c9c4fc2f6c38908"
+    },
+    {
+      "hash": "m8TZ9emU53S9w--amofadJr19QuGFHPvfRzD1vgikmc",
+      "key": "9bc4d9f5e994e774bdc3ef9a9a87da749af5f50b861473ef7d1cc3d6f8229267",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/871378c6eab492a3e689a9385dc45a12"
+    },
+    {
+      "hash": "P1Ad2wXHCCm7tRz-nKn_9X854GBFfCV7PM8l33Z_CHA",
+      "key": "3f501ddb05c70829bbb51cfe9ca9fff57f39e060457c257b3ccf25df767f0870",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/d2285965fe34b05465047401b8595dd0"
+    },
+    {
+      "hash": "3Y7kA7vL9eWLd9ykrAPrr6E6KEo9h9jqnKSQQ1qG-kg",
+      "key": "dd8ee403bbcbf5e58b77dca4ac03ebafa13a284a3d87d8ea9ca490435a86fa48",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/1681f34aaca71b8dfb70756bca331eb2"
+    },
+    {
+      "hash": "tDw6v69wi4mAzYYAP8S3HE_W0swBIq9ZrNroFm2D8N0",
+      "key": "b43c3abfaf708b8980cd86003fc4b71c4fd6d2cc0122af59acdae8166d83f0dd",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/c70b60b036aeacc715b521d25ea0f076"
+    },
+    {
+      "hash": "rXLsd4ZygZMyAJgG5VJYsRj-sHOG-4gYYMxh8C3sSnw",
+      "key": "ad72ec778672819332009806e55258b118feb07386fb881860cc61f02dec4a7c",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/45516d01e18e9f416d9e620fe7d8c9e8"
+    },
+    {
+      "hash": "FuAJql6Xb69l-M0uEMxkgsjy2-VrW-Sv4R0yKEzDc4Y",
+      "key": "16e009aa5e976faf65f8cd2e10cc6482c8f2dbe56b5be4afe11d32284cc37386",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/32b89deca03ca45cb3dc293452c83033"
+    },
+    {
+      "hash": "y8Brc2HtKY2EZ9AJiQhoJpPE7W8b-xNIEJ9U1mdVH6M",
+      "key": "cbc06b7361ed298d8467d0098908682693c4ed6f1bfb1348109f54d667551fa3",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/307a9d5d3eef890236589b986ffd9cf1"
+    },
+    {
+      "hash": "FfTwtpVnFpt-xHvW7KJ0OFG7hLUrW29o6sCIdICmIYk",
+      "key": "15f4f0b69567169b7ec47bd6eca2743851bb84b52b5b6f68eac0887480a62189",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/717768b0de691bb654b8fd869ea70658"
+    },
+    {
+      "hash": "yvALfyRpLicyEUH0SsbH8jpx19lPQ-cwDm3JYJJtRN0",
+      "key": "caf00b7f24692e27321141f44ac6c7f23a71d7d94f43e7300e6dc960926d44dd",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/1c5de94a9951d07fa2585ce34b1db159"
+    },
+    {
+      "hash": "c2SGPJvYH8NLn8G55_a7oxYUl-jlfHtjRsBdTQ2O8Cw",
+      "key": "7364863c9bd81fc34b9fc1b9e7f6bba3161497e8e57c7b6346c05d4d0d8ef02c",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/a00945eaa49d658793e32a0fc5e99fd9"
+    },
+    {
+      "hash": "ZcprlCAUJnL1OPedTAQzYWxlQCa7Q2CeJiRCAWkTBQk",
+      "key": "65ca6b9420142672f538f79d4c0433616c654026bb43609e2624420169130509",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/34c8c32cf54bfbbc3bed34daf55c4a58"
+    },
+    {
+      "hash": "Mdq6EECJCol14sKT5rOBHDWZCfY8CxmK2UXZZp4cYCU",
+      "key": "31daba1040890a8975e2c293e6b3811c359909f63c0b198ad945d9669e1c6025",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/281dbfeb889f9f55f8689f9a094e79da"
+    },
+    {
+      "hash": "3i-KX93YQxYORu8cmdZODvTTud8y7umYNw002wBBlpQ",
+      "key": "de2f8a5fddd843160e46ef1c99d64e0ef4d3b9df32eee998370d34db00419694",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/7d7c2be107779d3e7f70cd924398466e"
+    },
+    {
+      "hash": "F4CLA_xDLVY6pSe3BbSN9rkRLk0ACGvWLLoiOaM55Sw",
+      "key": "17808b03fc432d563aa527b705b48df6b9112e4d00086bd62cba2239a339e52c",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/e7079a96af5af5572d8320d6b9e60b1b"
+    },
+    {
+      "hash": "eyKICQqAobm5DqJh-kXcSSrhMIMWfV98BuJMkoUHBmg",
+      "key": "7b2288090a80a1b9b90ea261fa45dc492ae13083167d5f7c06e24c9285070668",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/1badc249285304f18e3febf639dbbc87"
+    },
+    {
+      "hash": "JhuZn0BZ_-66DrObeZTm2W7So5f_tE51X0wCXtKOuI8",
+      "key": "261b999f4059ffeeba0eb39b7994e6d96ed2a397ffb44e755f4c025ed28eb88f",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/a5c3421892d9e22d0d00eaef54dd0ba4"
+    },
+    {
+      "hash": "xVXlcX0S9cgaebCoen8WqVQpx88rYbc5V4Bl9elx28U",
+      "key": "c555e5717d12f5c81a79b0a87a7f16a95429c7cf2b61b739578065f5e971dbc5",
+      "contentType": "font/ttf",
+      "fileExtension": ".ttf",
+      "url": "../assets/7b6c6694858e22bae237b9ddc44fe81d"
+    },
+    {
+      "hash": "yFqOwjy5esB542w08zOTWQwVOulPOJOVvPOELg1nrUo",
+      "key": "c85a8ec23cb97ac079e36c34f33393590c153ae94f389395bcf3842e0d67ad4a",
+      "contentType": "audio/wav",
+      "fileExtension": ".wav",
+      "url": "../assets/bf93d94e883705ea7495c9cfa6e0a741"
+    },
+    {
+      "hash": "kr4xm0fiwv8PLGW0-dL4MTIiI_crYpUehNNlUBB3Jk0",
+      "key": "92be319b47e2c2ff0f2c65b4f9d2f831322223f72b62951e84d365501077264d",
+      "contentType": "audio/wav",
+      "fileExtension": ".wav",
+      "url": "../assets/48d37f36f8db5a83574d9c8b5546d6d3"
+    },
+    {
+      "hash": "pAJH-LiqDvzg6XHYi694v-M-Y2Z_v2JzdBPy7pwUxSY",
+      "key": "a40247f8b8aa0efce0e971d88baf78bfe33e63667fbf62737413f2ee9c14c526",
+      "contentType": "audio/wav",
+      "fileExtension": ".wav",
+      "url": "../assets/1b535fa55d7ef3d7d60c8c4fdb639139"
+    },
+    {
+      "hash": "uF_7_Uuw2MMKBVezSbEUU-TWoxYwZu8F_fCl_lhSYm0",
+      "key": "b85ffbfd4bb0d8c30a0557b349b11453e4d6a3163066ef05fdf0a5fe5852626d",
+      "contentType": "image/jpeg",
+      "fileExtension": ".jpg",
+      "url": "../assets/94d3fa65ec0d2775e4432c25e00accfa"
+    }
+  ],
+  "metadata": {},
+  "extra": {
+    "expoClient": {
+      "name": "SMTHC SPACE",
+      "slug": "smthc-space",
+      "version": "1.3.0",
+      "runtimeVersion": "1.0.0",
+      "updates": {
+        "enabled": true,
+        "checkAutomatically": "ON_LOAD",
+        "fallbackToCacheTimeout": 0,
+        "url": "https://smthc-r2-sync.samsokkheng0115.workers.dev/ota/manifest",
+        "disableAntiBrickingMeasures": true
+      },
+      "orientation": "portrait",
+      "icon": "./assets/icon.png",
+      "splash": {
+        "image": "./assets/splash-icon.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#000000"
+      },
+      "userInterfaceStyle": "automatic",
+      "ios": {
+        "supportsTablet": true,
+        "bundleIdentifier": "com.smthc.space",
+        "infoPlist": {
+          "NSFaceIDUsageDescription": "Unlock SMTHC SPACE to protect your private finances, notes, and schedules."
+        }
+      },
+      "android": {
+        "package": "com.smthc.space",
+        "versionCode": 1,
+        "adaptiveIcon": {
+          "backgroundColor": "#090D16",
+          "foregroundImage": "./assets/android-icon-foreground.png",
+          "backgroundImage": "./assets/android-icon-background.png",
+          "monochromeImage": "./assets/android-icon-monochrome.png"
+        },
+        "permissions": [
+          "android.permission.POST_NOTIFICATIONS",
+          "android.permission.SCHEDULE_EXACT_ALARM",
+          "android.permission.VIBRATE",
+          "android.permission.USE_BIOMETRIC",
+          "android.permission.USE_FINGERPRINT"
+        ],
+        "predictiveBackGestureEnabled": false
+      },
+      "web": {
+        "favicon": "./assets/favicon.png"
+      },
+      "plugins": [
+        "expo-audio",
+        [
+          "expo-notifications",
+          {
+            "sounds": [
+              "./assets/alarm_chime.wav",
+              "./assets/alarm_radar.wav",
+              "./assets/alarm_urgent.wav"
+            ]
+          }
+        ],
+        "expo-sharing",
+        "expo-secure-store",
+        "expo-font"
+      ],
+      "extra": {
+        "otaCommit": "1798746"
+      }
+    }
+  }
+}
